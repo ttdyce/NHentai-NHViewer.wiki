@@ -4,6 +4,7 @@
 - General
   - Displaying scroll-able comic list
   - Displaying vertically-scrolling comic content
+  - Sorting comic list by popularity
   - Searching (With custom tags and language)
   - Page skipping
 
