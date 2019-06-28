@@ -1,24 +1,17 @@
-# nhviewer wiki
-
-### Working pages:  
-- My home page
-- Favorite page
-- History page
-- Searching
-- Collection list page
-- Setting page
+# NHentaiViewer wiki
 
 ### Features: 
+- General
+  - Displaying scroll-able comic list
+  - Displaying vertically-scrolling comic content
+  - Searching (With custom tags and language)
+  - Page skipping
+
 - Collection system
   - add / remove collection list
-  - add / remove collection(comic)
-  - backup by desktop (using another Java program)
-- General
-  - Displaying scrollable comic list and comic
-  - Searching (With default settings)
-  - Jump to page
+  - add / remove comic into collection list
+  - backup collection content to desktop (using another Java program)
 
 ### Others: 
-- Refactored code (focus on activities, fragments)
-- Cleaned Navigation menu, setting page
 - Tried to implement MVC
+- Tried to implement Material Design
