@@ -1,18 +1,9 @@
 # NHentaiViewer wiki
 
-### Features: 
-- General
-  - Displaying scroll-able comic list
-  - Displaying vertically-scrolling comic content
-  - Sorting comic list by popularity
-  - Searching (With custom tags and language)
-  - Page skipping
+## Overview
 
-- Collection system
-  - add / remove collection list
-  - add / remove comic into collection list
-  - backup collection content to desktop (using another Java program)
+The application is applying MVP (Model-View-Presenter) architecture, [for more information](https://stackoverflow.com/questions/2056/what-are-mvp-and-mvc-and-what-is-the-difference).
 
-### Others: 
-- Tried to implement MVC
-- Tried to implement Material Design
+The user interface was inspired by [Material Design](https://material.io/design/introduction/#principles).
+
+---
